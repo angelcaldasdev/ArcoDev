@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d1a">
+
+    <meta name="description"
+        content="ArcoDev: páginas web, tiendas online, sistemas a la medida y asistentes con IA para negocios y emprendedores. Solicita tu presupuesto sin compromiso.">
+
+    <title>ArcoDev | Páginas web y software a la medida</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%232563eb%22/><text x=%2250%25%22 y=%2254%25%22 font-size=%2262%22 font-weight=%22800%22 font-family=%22Segoe UI, Arial, sans-serif%22 fill=%22%23ffffff%22 text-anchor=%22middle%22 dominant-baseline=%22central%22>A</text></svg>">
+
+    <link rel="stylesheet" href="style.css">
+
+    <noscript>
+        <style>
+            .reveal { opacity: 1; transform: none; }
+        </style>
+    </noscript>
+</head>
+
+<body>
+
+    <div class="barra-progreso" id="barraProgreso"></div>
+
+    <!-- NAVEGACIÓN -->
+    <header class="navegacion" id="navegacion">
+        <div class="contenedor navegacion-interior">
+
+            <a class="marca" href="#inicio">ARCODEV<span>.</span></a>
+
+            <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="menu" id="menu">
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#proceso">Cómo trabajo</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#contacto" class="boton boton-principal boton-chico">Solicitar presupuesto</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="portada">
+            <div class="contenedor portada-rejilla">
+
+                <div class="portada-texto">
+                    <p class="etiqueta"><span class="punto-estado"></span> Páginas web y software a la medida</p>
+
+                    <h1>Una web hecha a la medida de tu negocio</h1>
+
+                    <p class="portada-descripcion">
+                        Diseño y desarrollo páginas web, tiendas online, sistemas de gestión y asistentes con IA
+                        para negocios y emprendedores. Trabajas directo conmigo, de la idea a la publicación.
+                    </p>
+
+                    <div class="botones">
+                        <a href="#contacto" class="boton boton-principal">Solicitar presupuesto</a>
+                        <a href="#" class="boton boton-whatsapp" data-whatsapp>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zM20.52 3.45A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.4z"/></svg>
+                            Escribir por WhatsApp
+                        </a>
+                    </div>
+
+                    <ul class="ventajas">
+                        <li>Diseño adaptado a celular</li>
+                        <li>Alcance y precio por escrito</li>
+                        <li>Trabajo 100 % remoto</li>
+                    </ul>
+                </div>
+
+                <!-- Ilustración: ventana de navegador -->
+                <div class="portada-visual" aria-hidden="true">
+                    <div class="navegador">
+                        <div class="navegador-barra">
+                            <span></span><span></span><span></span>
+                            <div class="navegador-url">tunegocio.com</div>
+                        </div>
+                        <div class="navegador-cuerpo">
+                            <div class="maqueta-titulo"></div>
+                            <div class="maqueta-linea"></div>
+                            <div class="maqueta-linea corta"></div>
+                            <div class="maqueta-boton"></div>
+                            <div class="maqueta-tarjetas">
+                                <div></div><div></div><div></div>
+                            </div>
+                        </div>
+                        <div class="burbuja-chat">¡Hola! ¿Cotizamos tu web?</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="seccion">
+            <div class="contenedor">
+                <div class="encabezado reveal">
+                    <span>QUÉ HAGO</span>
+                    <h2>Servicios</h2>
+                    <p>Soluciones digitales para que tu negocio se vea profesional y trabaje mejor.</p>
+                </div>
+
+                <div class="rejilla rejilla-4">
+
+                    <article class="servicio reveal">
+                        <div class="servicio-icono">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                        </div>
+                        <h3>Páginas web para negocios</h3>
+                        <p>Sitio de presentación o landing page, rápido y adaptado a celular, para que tus clientes te encuentren y te escriban.</p>
+                    </article>
+
+                    <article class="servicio reveal" style="--retraso: 0.08s;">
+                        <div class="servicio-icono">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                        </div>
+                        <h3>Tiendas y catálogos online</h3>
+                        <p>Catálogo de productos con carrito, cuentas de usuario y registro de pedidos, listo para vender por internet.</p>
+                    </article>
+
+                    <article class="servicio reveal" style="--retraso: 0.16s;">
+                        <div class="servicio-icono">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                        </div>
+                        <h3>Sistemas a la medida</h3>
+                        <p>Reservas, citas, registros o inventario: aplicaciones con base de datos para ordenar la operación diaria de tu negocio.</p>
+                    </article>
+
+                    <article class="servicio reveal" style="--retraso: 0.24s;">
+                        <div class="servicio-icono">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        </div>
+                        <h3>Asistentes con IA</h3>
+                        <p>Chatbots que atienden consultas o registran información de forma automática, conectados a tus datos.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="seccion seccion-oscura">
+            <div class="contenedor">
+                <div class="encabezado reveal">
+                    <span>LO QUE YA CONSTRUÍ</span>
+                    <h2>Proyectos que respaldan mi trabajo</h2>
+                    <p>Aplicaciones reales, publicadas en la nube. Puedes verlas completas en mi portafolio.</p>
+                </div>
+
+                <div class="rejilla rejilla-2">
+
+                    <article class="proyecto reveal">
+                        <h3>CarpiFinanzas</h3>
+                        <p>Chatbot en Telegram que registra gastos y los clasifica automáticamente con IA.</p>
+                        <p class="proyecto-muestra">Demuestra: asistentes con IA y despliegue en la nube.</p>
+                        <div class="etiquetas"><span>Java</span><span>Spring Boot</span><span>Spring AI</span><span>PostgreSQL</span></div>
+                    </article>
+
+                    <article class="proyecto reveal" style="--retraso: 0.08s;">
+                        <h3>Misha la Gata Viral</h3>
+                        <p>Tienda virtual con carrito de compras, inicio de sesión de usuarios y pedidos guardados en la nube.</p>
+                        <p class="proyecto-muestra">Demuestra: tiendas online con usuarios y pedidos.</p>
+                        <div class="etiquetas"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>JWT</span></div>
+                    </article>
+
+                    <article class="proyecto reveal">
+                        <h3>AgendaAirBNB</h3>
+                        <p>Sistema de reservas hoteleras con control de disponibilidad de habitaciones y registro de huéspedes.</p>
+                        <p class="proyecto-muestra">Demuestra: sistemas de reservas con base de datos.</p>
+                        <div class="etiquetas"><span>Java</span><span>MySQL</span><span>POO</span></div>
+                    </article>
+
+                    <article class="proyecto reveal" style="--retraso: 0.08s;">
+                        <h3>SistemaEsSalud</h3>
+                        <p>Aplicación para gestionar pacientes, programar citas médicas y consultar el historial de consultas.</p>
+                        <p class="proyecto-muestra">Demuestra: sistemas de citas y registros.</p>
+                        <div class="etiquetas"><span>Java</span><span>Arquitectura por capas</span><span>JSON</span></div>
+                    </article>
+
+                </div>
+
+                <div class="centrado reveal">
+                    <a href="https://angelcaldasdev.github.io/Angel-Caldas-Ocmin-Portafolio/#proyectos"
+                        target="_blank" rel="noopener noreferrer" class="boton boton-contorno">
+                        Ver proyectos completos en mi portafolio
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESO -->
+        <section id="proceso" class="seccion">
+            <div class="contenedor">
+                <div class="encabezado reveal">
+                    <span>CÓMO TRABAJO</span>
+                    <h2>Un proceso claro, de principio a fin</h2>
+                    <p>Sabrás qué se hará, cuánto cuesta y qué recibirás antes de empezar.</p>
+                </div>
+
+                <div class="rejilla rejilla-4 pasos">
+
+                    <div class="paso reveal">
+                        <div class="paso-numero">1</div>
+                        <h3>Conversamos</h3>
+                        <p>Me cuentas sobre tu negocio, qué necesitas y qué quieres lograr.</p>
+                    </div>
+
+                    <div class="paso reveal" style="--retraso: 0.08s;">
+                        <div class="paso-numero">2</div>
+                        <h3>Propuesta por escrito</h3>
+                        <p>Te envío el alcance, el plazo y el precio, para que decidas con claridad.</p>
+                    </div>
+
+                    <div class="paso reveal" style="--retraso: 0.16s;">
+                        <div class="paso-numero">3</div>
+                        <h3>Desarrollo con avances</h3>
+                        <p>Construyo tu proyecto y te muestro el progreso para ajustar a tiempo.</p>
+                    </div>
+
+                    <div class="paso reveal" style="--retraso: 0.24s;">
+                        <div class="paso-numero">4</div>
+                        <h3>Publicación y acompañamiento</h3>
+                        <p>Dejo todo funcionando en internet y te acompaño con tus primeras dudas.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE ARCODEV -->
+        <section class="seccion seccion-oscura">
+            <div class="contenedor sobre">
+                <div class="reveal">
+                    <h2>Detrás de ArcoDev</h2>
+                    <p>
+                        Soy <strong>Ángel Caldas Ocmín</strong>, estudiante de Ingeniería de Sistemas en la UPN y
+                        desarrollador Full Stack con Java, Spring Boot y Angular. Becado en innovación y finalista
+                        en proyectos de innovación.
+                    </p>
+                    <p>
+                        ArcoDev es mi estudio de desarrollo: trabajo de forma directa, sin intermediarios, y me
+                        comprometo con proyectos que puedo entregar bien.
+                    </p>
+                    <a href="https://angelcaldasdev.github.io/Angel-Caldas-Ocmin-Portafolio/"
+                        target="_blank" rel="noopener noreferrer" class="enlace-flecha">
+                        Conoce mi portafolio completo →
+                    </a>
+                </div>
+
+                <div class="tecnologias reveal" style="--retraso: 0.12s;">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular" title="Angular">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion">
+            <div class="contenedor contacto-rejilla">
+
+                <div class="contacto-texto reveal">
+                    <span class="sobretitulo">HABLEMOS DE TU PROYECTO</span>
+                    <h2>Cuéntame qué necesita tu negocio</h2>
+                    <p>Escríbeme y te respondo con una propuesta concreta. Sin compromiso.</p>
+
+                    <div class="tarjeta-whatsapp" data-whatsapp>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25d366" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zM20.52 3.45A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.4z"/></svg>
+                        <div>
+                            <strong>¿Prefieres hablar directamente?</strong>
+                            <span>Escríbeme por WhatsApp y conversamos sobre tu proyecto.</span>
+                        </div>
+                        <a href="#" class="boton boton-whatsapp boton-chico" data-enlace-whatsapp>Abrir WhatsApp</a>
+                    </div>
+
+                    <p class="separador-texto" data-whatsapp>o rellena el formulario</p>
+                </div>
+
+                <form class="formulario reveal" id="formularioContacto" style="--retraso: 0.12s;" novalidate>
+
+                    <div class="campo">
+                        <label for="campoNombre">Nombre *</label>
+                        <input type="text" id="campoNombre" name="nombre" autocomplete="name" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="campoNegocio">Negocio o empresa</label>
+                        <input type="text" id="campoNegocio" name="negocio" autocomplete="organization">
+                    </div>
+
+                    <div class="campo">
+                        <label for="campoSector">Sector</label>
+                        <select id="campoSector" name="sector">
+                            <option value="">Selecciona tu sector</option>
+                            <option>Restaurante o cafetería</option>
+                            <option>Salud o clínica</option>
+                            <option>Educación</option>
+                            <option>Comercio o tienda</option>
+                            <option>Servicios profesionales</option>
+                            <option>Turismo u hospedaje</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="campoTelefono">Teléfono o WhatsApp</label>
+                        <input type="tel" id="campoTelefono" name="telefono" autocomplete="tel">
+                    </div>
+
+                    <div class="campo campo-ancho">
+                        <label for="campoCorreo">Correo electrónico</label>
+                        <input type="email" id="campoCorreo" name="correo" autocomplete="email">
+                    </div>
+
+                    <div class="campo campo-ancho">
+                        <label for="campoMensaje">Mensaje *</label>
+                        <textarea id="campoMensaje" name="mensaje" rows="4"
+                            placeholder="Cuéntame brevemente qué necesitas y para qué negocio" required></textarea>
+                    </div>
+
+                    <p class="formulario-error" id="formularioError" role="alert" hidden></p>
+
+                    <div class="formulario-botones campo-ancho">
+                        <button type="button" class="boton boton-principal" id="botonEnviarWhatsapp" data-whatsapp>Enviar por WhatsApp</button>
+                        <button type="button" class="boton boton-contorno" id="botonEnviarCorreo">Enviar por correo</button>
+                    </div>
+
+                    <p class="formulario-nota campo-ancho">
+                        Al enviar se abrirá WhatsApp o tu correo con el mensaje ya redactado. No guardo tus datos en ningún servidor.
+                    </p>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor pie-interior">
+            <p>© <span id="anioActual"></span> <strong>ArcoDev</strong> · Ángel Caldas Ocmin</p>
+            <a href="https://angelcaldasdev.github.io/Angel-Caldas-Ocmin-Portafolio/"
+                target="_blank" rel="noopener noreferrer">Portafolio</a>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="#" class="whatsapp-flotante" data-whatsapp data-enlace-whatsapp aria-label="Escribir por WhatsApp"
+        target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zM20.52 3.45A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.4z"/></svg>
+    </a>
+
+    <script src="funciones.js"></script>
+
+</body>
+
+</html>
